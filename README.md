@@ -140,7 +140,7 @@ Pada aplikasi web Streamlit, pengguna juga dapat memilih mode **Ensemble Soft-Vo
 
 ## e. Tautan Demo Langsung
 
-- **Streamlit Community Cloud**: `[Tambahkan URL Streamlit Cloud Anda setelah deploy]`
+- **Streamlit Community Cloud**: [https://sylfishbd-fish-classifier.streamlit.app](https://sylfishbd-fish-classifier.streamlit.app)
 - **Repositori GitHub**: [https://github.com/Nauval09/uap-pembelajaran-mesin-farm](https://github.com/Nauval09/uap-pembelajaran-mesin-farm)
 
 ---
